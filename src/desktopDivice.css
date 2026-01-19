@@ -2,4 +2,28 @@
   .nav {
     padding: 18px 200px;
   }
+  .about-info {
+    max-width: 100%;
+    margin: 0 200px;
+  }
+  .about-rate {
+    max-width: 100%;
+    margin: 0 200px;
+  }
+  .choose {
+    padding: 120px 20px;
+  }
+  .choose-info {
+    display: grid;
+    gap: 24px;
+    max-width: 100%;
+    padding: 0 200px;
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .featured-content {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+  }
 }
