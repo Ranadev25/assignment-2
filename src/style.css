@@ -1,0 +1,60 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  list-style: none;
+  text-decoration: none;
+}
+:root {
+  --nev-bg-color: #1a0b2e;
+  --paragraph-color: #ffffff;
+  --number-text-color: #00ff88;
+  --choose-bg-color: rgba(35, 14, 61, 1);
+  --choose-card-bg-color: rgba(53, 17, 101, 0.4);
+  --featured-bg-color: rgba(26, 11, 46, 1);
+  --featured-card-bg-color: rgba(37, 13, 68, 1);
+  --meet-card-bg-color: rgba(53, 17, 101, 0.4);
+  --body-bg-color: rgba(26, 11, 46, 1);
+}
+body {
+  font-family: "Inter", sans-serif;
+  max-width: 1600px;
+  margin: auto;
+}
+
+.text-gradient {
+  background: linear-gradient(
+    to top right,
+    rgba(247, 233, 63, 1),
+    rgba(251, 9, 180, 1),
+    rgba(145, 0, 248, 1)
+  );
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.bg-gradient {
+  background: linear-gradient(
+    48deg,
+    rgba(247, 233, 63, 1),
+    rgba(251, 9, 180, 1),
+    rgba(145, 0, 248, 1)
+  );
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 20px;
+  color: white;
+  background: var(--nev-bg-color);
+}
+.nav .hamburger {
+  font-size: 30px;
+}
+.nav ul,
+.nav .btn {
+  display: none;
+}
