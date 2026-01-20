@@ -1,21 +1,15 @@
 @media (min-width: 992px) {
-  .nav {
-    padding: 18px 200px;
+  .container {
+    padding: 0 40px;
   }
-  .about-info {
-    max-width: 100%;
-    margin: 0 200px;
-  }
-  .about-rate {
-    max-width: 100%;
-    margin: 0 200px;
+
+  .nav .container {
+    padding: 0 40px;
   }
 
   .choose-info {
     display: grid;
     gap: 24px;
-    max-width: 100%;
-    padding: 0 200px;
     grid-template-columns: repeat(3, 1fr);
   }
 
@@ -24,17 +18,28 @@
     grid-template-columns: repeat(3, 1fr);
     justify-content: space-between;
     gap: 20px;
-    max-width: 100%;
-    margin: 0 200px;
   }
   .meet-content {
     background: var(--meet-card-bg-color);
     padding: 40px 20px;
     text-align: left;
     border-radius: 20px;
-    max-width: 100%;
-    margin: 0 200px;
     display: flex;
     gap: 30px;
+  }
+
+  .video-wrapper {
+    aspect-ratio: 16 / 9;
+  }
+
+  .play-pause-circle {
+    width: 70px;
+    height: 70px;
+  }
+
+  .play-icon,
+  .pause-icon {
+    width: 28px;
+    height: 28px;
   }
 }

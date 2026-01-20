@@ -20,7 +20,7 @@
     />
 
     <!-- external css link for mobile device  -->
-    <link rel="stylesheet" href="./src/style.css" />.
+    <link rel="stylesheet" href="./src/style.css" />
 
     <!-- external css link for mobile tablet device  -->
     <link rel="stylesheet" href="./src/tabletDivice.css" />
@@ -31,22 +31,28 @@
   </head>
   <body>
     <!-- this is header section  -->
+    <input type="checkbox" id="menu-toggle" class="menu-toggle" />
+    <label for="menu-toggle" class="menu-backdrop"></label>
     <header>
       <nav class="nav">
-        <h1>Tech<span class="text-gradient">Wave</span></h1>
+        <div class="container">
+          <h1>Tech<span class="text-gradient">Wave</span></h1>
 
-        <div class="hamburger">
-          <i class="fa-solid fa-bars"></i>
-        </div>
+          <label for="menu-toggle" class="hamburger">
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+          </label>
 
-        <ul class="">
-          <li><a href="#">About</a></li>
-          <li><a href="#">Episodes</a></li>
-          <li><a href="#">Host</a></li>
-        </ul>
-        <div class="btn">
-          <button>Subscribe</button>
-          <i class="fa-solid fa-arrow-right"></i>
+          <ul class="nav-menu">
+            <li><a href="#about">About</a></li>
+            <li><a href="#episodes">Episodes</a></li>
+            <li><a href="#host">Host</a></li>
+          </ul>
+          <div class="btn">
+            <button>Subscribe</button>
+            <i class="fa-solid fa-arrow-right"></i>
+          </div>
         </div>
       </nav>
     </header>
@@ -54,71 +60,81 @@
     <!-- this is main content  -->
     <main>
       <section class="banner">
-        <div class="banner-top">
-          <img
-            class="hero-circle"
-            src="./assets/hero-circle.png"
-            alt="hero-circle"
-          />
-          <img class="microphone" src="./assets/microphone.png" alt="" />
-          <span class="new-btn">NEW</span>
-        </div>
-        <div class="banner-buttom">
-          <h1>TechWave</h1>
-          <p class="paragraph">
-            Your daily dose of tech insights, productivity hacks, and personal
-            growth
-          </p>
-          <div class="total-btn">
-            <div class="mybtn">
-              <img src="./assets/spotify.png" alt="" />
-              <p>Listen on Spotify</p>
-            </div>
-            <div class="extra-btn">
-              <img src="./assets/message.png" alt="" />
-              <p>Subscribe</p>
+        <div class="container">
+          <div class="banner-top">
+            <img
+              class="hero-circle"
+              src="./assets/hero-circle.png"
+              alt="hero-circle"
+            />
+            
+            <div class="circle circle-1"></div>
+            <div class="circle circle-2"></div>
+            <div class="circle circle-3"></div>
+
+            <img class="microphone" src="./assets/microphone.png" alt="" />
+            <span class="new-btn">NEW</span>
+          </div>
+          <div class="banner-buttom">
+            <h1>TechWave</h1>
+            <p class="paragraph">
+              Your daily dose of tech insights, productivity hacks, and personal
+              growth
+            </p>
+            <div class="total-btn">
+              <div class="mybtn">
+                <img src="./assets/spotify.png" alt="" />
+                <p>Listen on Spotify</p>
+              </div>
+              <div class="extra-btn">
+                <img src="./assets/message.png" alt="" />
+                <p>Subscribe</p>
+              </div>
             </div>
           </div>
         </div>
       </section>
 
-      <section class="about">
-        <div class="about-info">
-          <h1 class="header-1">About the Podcast</h1>
-          <p class="paragraph-2">
-            TechWave is your go-to podcast for staying ahead in the fast-paced
-            world of technology. We break down complex topics into digestible
-            insights, explore productivity strategies that actually work, and
-            share stories of personal growth from industry leaders.
-          </p>
-          <p class="paragraph-2">
-            Join thousands of young professionals and tech enthusiasts who start
-            their day with TechWave.
-          </p>
-        </div>
-        <div class="about-rate">
-          <div class="about-card">
-            <h1>50k+</h1>
-            <p>Monthly Listeners</p>
+      <section class="about" id="about">
+        <div class="container">
+          <div class="about-info">
+            <h1 class="header-1">About the Podcast</h1>
+            <p class="paragraph-2">
+              TechWave is your go-to podcast for staying ahead in the fast-paced
+              world of technology. We break down complex topics into digestible
+              insights, explore productivity strategies that actually work, and
+              share stories of personal growth from industry leaders.
+            </p>
+            <p class="paragraph-2">
+              Join thousands of young professionals and tech enthusiasts who start
+              their day with TechWave.
+            </p>
           </div>
-          <div class="about-card">
-            <h1>200+</h1>
-            <p>Episodes Published</p>
-          </div>
-          <div class="about-card">
-            <h1>4.9+</h1>
-            <p>Average Rating</p>
-          </div>
-          <div class="about-card">
-            <h1>50+</h1>
-            <p>Industry Experts</p>
+          <div class="about-rate">
+            <div class="about-card">
+              <h1>50k+</h1>
+              <p>Monthly Listeners</p>
+            </div>
+            <div class="about-card">
+              <h1>200+</h1>
+              <p>Episodes Published</p>
+            </div>
+            <div class="about-card">
+              <h1>4.9+</h1>
+              <p>Average Rating</p>
+            </div>
+            <div class="about-card">
+              <h1>50+</h1>
+              <p>Industry Experts</p>
+            </div>
           </div>
         </div>
       </section>
 
       <section class="choose">
-        <h1 class="choose-h1">Why Choose TechWave</h1>
-        <div class="choose-info">
+        <div class="container">
+          <h1 class="choose-h1">Why Choose TechWave</h1>
+          <div class="choose-info">
           <div class="choose-card card-1">
             <img src="./assets/headphone.png" alt="" />
             <h3>Premium Audio Quality</h3>
@@ -166,29 +182,70 @@
             </p>
           </div>
         </div>
+        </div>
       </section>
 
-      <section class="featured">
-        <h1 class="choose-h1">Featured Episodes</h1>
+      <section class="featured" id="episodes">
+        <div class="container">
+          <h1 class="choose-h1">Featured Episodes</h1>
 
-        <div class="featured-content">
+          <div class="featured-content">
           <div class="featured-card">
-            <iframe
-              src="https://www.youtube.com/embed/iZHNf6MXhFM?si=1jclUfJ07zR0wjcl"
-              title="YouTube video player"
-              frameborder="0"
-              allow="
-                accelerometer;
-                autoplay;
-                clipboard-write;
-                encrypted-media;
-                gyroscope;
-                picture-in-picture;
-                web-share;
-              "
-              referrerpolicy="strict-origin-when-cross-origin"
-              allowfullscreen
-            ></iframe>
+            <div class="video-wrapper">
+              <input type="checkbox" id="video-toggle-1" class="video-toggle" />
+              <img 
+                src="https://img.youtube.com/vi/iZHNf6MXhFM/maxresdefault.jpg" 
+                alt="Video thumbnail" 
+                class="video-thumbnail"
+              />
+              <iframe
+                class="video-iframe video-iframe-paused"
+                src="https://www.youtube.com/embed/iZHNf6MXhFM?autoplay=0&rel=0&enablejsapi=1"
+                title="YouTube video player"
+                frameborder="0"
+                allow="
+                  accelerometer;
+                  autoplay;
+                  clipboard-write;
+                  encrypted-media;
+                  gyroscope;
+                  picture-in-picture;
+                  web-share;
+                "
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen
+              ></iframe>
+              <iframe
+                class="video-iframe video-iframe-playing"
+                src="https://www.youtube.com/embed/iZHNf6MXhFM?autoplay=1&rel=0&enablejsapi=1"
+                title="YouTube video player"
+                frameborder="0"
+                allow="
+                  accelerometer;
+                  autoplay;
+                  clipboard-write;
+                  encrypted-media;
+                  gyroscope;
+                  picture-in-picture;
+                  web-share;
+                "
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen
+              ></iframe>
+              <label for="video-toggle-1" class="video-overlay">
+                <div class="play-pause-btn">
+                  <div class="play-pause-circle">
+                    <svg class="play-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M8 5V19L19 12L8 5Z" fill="currentColor"/>
+                    </svg>
+                    <svg class="pause-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M6 4H10V20H6V4Z" fill="currentColor"/>
+                      <path d="M14 4H18V20H14V4Z" fill="currentColor"/>
+                    </svg>
+                  </div>
+                </div>
+              </label>
+            </div>
             <div class="video-info">
               <h3>The Future of AI in Everyday Life</h3>
               <p class="paragraph-2">
@@ -203,22 +260,61 @@
           </div>
 
           <div class="featured-card">
-            <iframe
-              src="https://www.youtube.com/embed/RYeRn5_xL7k?si=_YM7j0sR1zHbseGU"
-              title="YouTube video player"
-              frameborder="0"
-              allow="
-                accelerometer;
-                autoplay;
-                clipboard-write;
-                encrypted-media;
-                gyroscope;
-                picture-in-picture;
-                web-share;
-              "
-              referrerpolicy="strict-origin-when-cross-origin"
-              allowfullscreen
-            ></iframe>
+            <div class="video-wrapper">
+              <input type="checkbox" id="video-toggle-2" class="video-toggle" />
+              <img 
+                src="https://img.youtube.com/vi/RYeRn5_xL7k/maxresdefault.jpg" 
+                alt="Video thumbnail" 
+                class="video-thumbnail"
+              />
+              <iframe
+                class="video-iframe video-iframe-paused"
+                src="https://www.youtube.com/embed/RYeRn5_xL7k?autoplay=0&rel=0&enablejsapi=1"
+                title="YouTube video player"
+                frameborder="0"
+                allow="
+                  accelerometer;
+                  autoplay;
+                  clipboard-write;
+                  encrypted-media;
+                  gyroscope;
+                  picture-in-picture;
+                  web-share;
+                "
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen
+              ></iframe>
+              <iframe
+                class="video-iframe video-iframe-playing"
+                src="https://www.youtube.com/embed/RYeRn5_xL7k?autoplay=1&rel=0&enablejsapi=1"
+                title="YouTube video player"
+                frameborder="0"
+                allow="
+                  accelerometer;
+                  autoplay;
+                  clipboard-write;
+                  encrypted-media;
+                  gyroscope;
+                  picture-in-picture;
+                  web-share;
+                "
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen
+              ></iframe>
+              <label for="video-toggle-2" class="video-overlay">
+                <div class="play-pause-btn">
+                  <div class="play-pause-circle">
+                    <svg class="play-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M8 5V19L19 12L8 5Z" fill="currentColor"/>
+                    </svg>
+                    <svg class="pause-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M6 4H10V20H6V4Z" fill="currentColor"/>
+                      <path d="M14 4H18V20H14V4Z" fill="currentColor"/>
+                    </svg>
+                  </div>
+                </div>
+              </label>
+            </div>
             <div class="video-info">
               <h3>The Future of AI in Everyday Life</h3>
               <p class="paragraph-2">
@@ -233,22 +329,61 @@
           </div>
 
           <div class="featured-card">
-            <iframe
-              src="https://www.youtube.com/embed/i4laq6e_B6U?si=xcrDu-mtOgLkZPqd"
-              title="YouTube video player"
-              frameborder="0"
-              allow="
-                accelerometer;
-                autoplay;
-                clipboard-write;
-                encrypted-media;
-                gyroscope;
-                picture-in-picture;
-                web-share;
-              "
-              referrerpolicy="strict-origin-when-cross-origin"
-              allowfullscreen
-            ></iframe>
+            <div class="video-wrapper">
+              <input type="checkbox" id="video-toggle-3" class="video-toggle" />
+              <img 
+                src="https://img.youtube.com/vi/i4laq6e_B6U/maxresdefault.jpg" 
+                alt="Video thumbnail" 
+                class="video-thumbnail"
+              />
+              <iframe
+                class="video-iframe video-iframe-paused"
+                src="https://www.youtube.com/embed/i4laq6e_B6U?autoplay=0&rel=0&enablejsapi=1"
+                title="YouTube video player"
+                frameborder="0"
+                allow="
+                  accelerometer;
+                  autoplay;
+                  clipboard-write;
+                  encrypted-media;
+                  gyroscope;
+                  picture-in-picture;
+                  web-share;
+                "
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen
+              ></iframe>
+              <iframe
+                class="video-iframe video-iframe-playing"
+                src="https://www.youtube.com/embed/i4laq6e_B6U?autoplay=1&rel=0&enablejsapi=1"
+                title="YouTube video player"
+                frameborder="0"
+                allow="
+                  accelerometer;
+                  autoplay;
+                  clipboard-write;
+                  encrypted-media;
+                  gyroscope;
+                  picture-in-picture;
+                  web-share;
+                "
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen
+              ></iframe>
+              <label for="video-toggle-3" class="video-overlay">
+                <div class="play-pause-btn">
+                  <div class="play-pause-circle">
+                    <svg class="play-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M8 5V19L19 12L8 5Z" fill="currentColor"/>
+                    </svg>
+                    <svg class="pause-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M6 4H10V20H6V4Z" fill="currentColor"/>
+                      <path d="M14 4H18V20H14V4Z" fill="currentColor"/>
+                    </svg>
+                  </div>
+                </div>
+              </label>
+            </div>
             <div class="video-info">
               <h3>The Future of AI in Everyday Life</h3>
               <p class="paragraph-2">
@@ -263,7 +398,7 @@
           </div>
         </div>
 
-        <div class="meet-host">
+        <div class="meet-host" id="host">
           <h1 class="choose-h1" style="margin-top: 60px">Meet The Host</h1>
 
           <div class="meet-content">
@@ -296,12 +431,13 @@
             </div>
           </div>
         </div>
+        </div>
       </section>
     </main>
 
     <!-- this is footer section  -->
     <footer class="footer">
-      <div>
+      <div class="container">
         <h1>Tech<span class="text-gradient">Wave</span></h1>
         <div class="footer-social">
           <div class="social">
