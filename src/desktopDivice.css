@@ -10,9 +10,7 @@
     max-width: 100%;
     margin: 0 200px;
   }
-  .choose {
-    padding: 120px 20px;
-  }
+
   .choose-info {
     display: grid;
     gap: 24px;
@@ -22,8 +20,21 @@
   }
 
   .featured-content {
-    display: flex;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
     justify-content: space-between;
     gap: 20px;
+    max-width: 100%;
+    margin: 0 200px;
+  }
+  .meet-content {
+    background: var(--meet-card-bg-color);
+    padding: 40px 20px;
+    text-align: left;
+    border-radius: 20px;
+    max-width: 100%;
+    margin: 0 200px;
+    display: flex;
+    gap: 30px;
   }
 }

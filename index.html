@@ -4,11 +4,13 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
+    <!-- this is google font  -->
     <link
       href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
       rel="stylesheet"
     />
 
+    <!-- this is font-awesome cdn  -->
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
@@ -16,12 +18,19 @@
       crossorigin="anonymous"
       referrerpolicy="no-referrer"
     />
-    <link rel="stylesheet" href="./src/style.css" />
+
+    <!-- external css link for mobile device  -->
+    <link rel="stylesheet" href="./src/style.css" />.
+
+    <!-- external css link for mobile tablet device  -->
     <link rel="stylesheet" href="./src/tabletDivice.css" />
+
+    <!-- external css link for desktop device  -->
     <link rel="stylesheet" href="./src/desktopDivice.css" />
     <title>Assignment-02</title>
   </head>
   <body>
+    <!-- this is header section  -->
     <header>
       <nav class="nav">
         <h1>Tech<span class="text-gradient">Wave</span></h1>
@@ -42,6 +51,7 @@
       </nav>
     </header>
 
+    <!-- this is main content  -->
     <main>
       <section class="banner">
         <div class="banner-top">
@@ -160,11 +170,10 @@
 
       <section class="featured">
         <h1 class="choose-h1">Featured Episodes</h1>
+
         <div class="featured-content">
           <div class="featured-card">
             <iframe
-              width="100%"
-              height="250px"
               src="https://www.youtube.com/embed/iZHNf6MXhFM?si=1jclUfJ07zR0wjcl"
               title="YouTube video player"
               frameborder="0"
@@ -195,8 +204,6 @@
 
           <div class="featured-card">
             <iframe
-              width="100%"
-              height="250px"
               src="https://www.youtube.com/embed/RYeRn5_xL7k?si=_YM7j0sR1zHbseGU"
               title="YouTube video player"
               frameborder="0"
@@ -227,8 +234,6 @@
 
           <div class="featured-card">
             <iframe
-              width="100%"
-              height="250px"
               src="https://www.youtube.com/embed/i4laq6e_B6U?si=xcrDu-mtOgLkZPqd"
               title="YouTube video player"
               frameborder="0"
@@ -257,9 +262,67 @@
             </div>
           </div>
         </div>
+
+        <div class="meet-host">
+          <h1 class="choose-h1" style="margin-top: 60px">Meet The Host</h1>
+
+          <div class="meet-content">
+            <div class="meet-owner">
+              <img src="./assets/host.png" alt="" />
+            </div>
+            <div class="meet-owner-info">
+              <h3>Alex Kumar</h3>
+              <p class="paragraph-2">
+                Tech entrepreneur, productivity expert, and lifelong learner.
+                Alex has been in the tech industry for over 10 years, working
+                with startups and Fortune 500 companies. Through TechWave, Alex
+                shares insights from industry leaders and practical advice for
+                anyone looking to grow in tech.
+              </p>
+              <div class="socucial">
+                <div>
+                  <img src="./assets/linkedin.png" alt="" />
+                </div>
+                <div>
+                  <img src="./assets/x.png" alt="" />
+                </div>
+                <div>
+                  <img src="./assets/instagram.png" alt="" />
+                </div>
+                <div>
+                  <img src="./assets/youtube.png" alt="" />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
       </section>
     </main>
 
-    <footer></footer>
+    <!-- this is footer section  -->
+    <footer class="footer">
+      <div>
+        <h1>Tech<span class="text-gradient">Wave</span></h1>
+        <div class="footer-social">
+          <div class="social">
+            <img src="./assets/spotify.png" alt="" />
+            <p>Spotify</p>
+          </div>
+          <div class="social">
+            <img src="./assets/apple-podcast.png" alt="" />
+            <p>Apple Podcasts</p>
+          </div>
+          <div class="social">
+            <img src="./assets/youtube-podcast.png" alt="" />
+            <p>YouTube</p>
+          </div>
+          <div class="social">
+            <img src="./assets/twitter.png" alt="" />
+            <p>twitter</p>
+          </div>
+        </div>
+        <p>© 2026 TechWave Podcast. All rights reserved.</p>
+      </div>
+    </footer>
   </body>
 </html>
